@@ -28,6 +28,21 @@ The program obtains random bytes from the operating system's secure random sourc
 ```bash
 python TRNG.py
 ```
+## References and Learning Resources
 
+The following open-source repositories and official documentation were referred to while studying the concepts of True Random Number Generation, entropy sources, cryptographically secure random generation, and statistical testing.
+
+1. **neoTRNG:** https://github.com/stnolting/neoTRNG  
+   Referred to for understanding physical entropy sources, ring oscillators, and hardware TRNG architecture.
+
+2. **Python Secrets Module:** https://github.com/python/cpython/blob/main/Doc/library/secrets.rst  
+   Referred to for understanding OS-based cryptographically secure random number generation and Python's `secrets` module.
+
+3. **NIST Statistical Test Suite:** https://github.com/terrillmoore/NIST-Statistical-Test-Suite  
+   Referred to for learning about statistical testing of random-number generators.
+
+4. **Secworks TRNG:** https://github.com/secworks/trng  
+   Referred to for understanding entropy sources, CSPRNG architecture, and hardware TRNG design.
+   
 ## Note
 This is an educational software demonstration using the operating system's cryptographically secure random source. It does not directly implement a physical hardware TRNG.
